@@ -1,17 +1,19 @@
+"""ConvLSTM具体实现"""
+
 import torch.nn as nn
 import torch
 
 # 核心思想：在每个时间步，使用卷积操作代替全连接层来处理输入和隐藏状态，从而保留空间结构。
 # 通过堆叠多个 ConvLSTM 层，可以提取更高层次的时空特征。
 
-# 单个时间步处理单元，包含输入门、遗忘门、输出门和候选记忆，更新隐藏状态h和记忆细胞c
+# 单个时间步处理单元，包含输入门i、遗忘门f、输出门o和候选记忆g，更新隐藏状态h和记忆细胞c
 class ConvLSTMCell(nn.Module):
 
     def __init__(self, input_dim, hidden_dim, kernel_size, bias):
         """
         Initialize ConvLSTM cell.
 
-        Parameters
+        输入参数:
         ----------
         input_dim: int
             输入张量通道数，例如视频帧通道数（rgb为3）
@@ -78,7 +80,7 @@ class ConvLSTM(nn.Module):
 
     """
 
-    Parameters:
+    输入参数:
         input_dim: 输入通道数
         hidden_dim: 隐藏状态通道数
         kernel_size: 卷积核大小

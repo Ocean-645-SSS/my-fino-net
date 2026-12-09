@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "test_fraction": 0.3,
+  "stratification": [
+    "action",
+    "label"
+  ],
+  "train": [
+    "place/13", "place/15", "place/19", "place/22", "place/29", "place/37", "place/4", "place/50", "place/9",
+    "place/10", "place/11", "place/12", "place/14", "place/16", "place/20", "place/21", "place/24", "place/25", "place/27", "place/31", "place/33", "place/34", "place/36", "place/38", "place/39", "place/42", "place/43", "place/44", "place/48", "place/7", "place/8",
+    "pour/17", "pour/18", "pour/19", "pour/28", "pour/32", "pour/35", "pour/4", "pour/41", "pour/46", "pour/48", "pour/53", "pour/54", "pour/56", "pour/58", "pour/63", "pour/7", "pour/8",
+    "pour/1", "pour/11", "pour/13", "pour/15", "pour/16", "pour/20", "pour/25", "pour/26", "pour/27", "pour/30", "pour/36", "pour/37", "pour/38", "pour/39", "pour/40", "pour/47", "pour/5", "pour/51", "pour/52", "pour/55", "pour/57", "pour/59", "pour/6", "pour/60", "pour/61", "pour/64", "pour/66", "pour/67", "pour/9",
+    "push/10", "push/11", "push/19", "push/20", "push/25", "push/31", "push/36", "push/9",
+    "push/12", "push/14", "push/15", "push/21", "push/22", "push/24", "push/26", "push/27", "push/28", "push/30", "push/33", "push/6", "push/8",
+    "put_in/13", "put_in/15", "put_in/17", "put_in/23", "put_in/29", "put_in/37", "put_in/38", "put_in/41", "put_in/42", "put_in/44", "put_in/46", "put_in/48", "put_in/50", "put_in/53", "put_in/54", "put_in/9",
+    "put_in/10", "put_in/11", "put_in/16", "put_in/18", "put_in/2", "put_in/20", "put_in/21", "put_in/24", "put_in/26", "put_in/3", "put_in/31", "put_in/33", "put_in/34", "put_in/35", "put_in/39", "put_in/4", "put_in/49", "put_in/51", "put_in/52", "put_in/55", "put_in/57", "put_in/6", "put_in/7",
+    "put_on/1", "put_on/10", "put_on/11", "put_on/20", "put_on/25", "put_on/9",
+    "put_on/12", "put_on/14", "put_on/16", "put_on/17", "put_on/19", "put_on/21", "put_on/22", "put_on/26", "put_on/28", "put_on/29", "put_on/30", "put_on/4", "put_on/6", "put_on/7"
+  ],
+  "evaluation": [
+    "place/3", "place/32", "place/35", "place/49", "place/17", "place/18", "place/23", "place/26", "place/30", "place/40", "place/41", "place/45", "place/46", "place/5",
+    "pour/2", "pour/23", "pour/24", "pour/3", "pour/31", "pour/34", "pour/45", "pour/62", "pour/10", "pour/12", "pour/14", "pour/21", "pour/22", "pour/29", "pour/33", "pour/42", "pour/43", "pour/44", "pour/49", "pour/50", "pour/65",
+    "push/32", "push/34", "push/35", "push/7", "push/13", "push/16", "push/23", "push/29", "push/4", "push/5",
+    "put_in/30", "put_in/36", "put_in/40", "put_in/43", "put_in/45", "put_in/5", "put_in/8", "put_in/1", "put_in/12", "put_in/14", "put_in/19", "put_in/22", "put_in/25", "put_in/27", "put_in/32", "put_in/47", "put_in/56",
+    "put_on/13", "put_on/24", "put_on/5", "put_on/15", "put_on/18", "put_on/2", "put_on/23", "put_on/27", "put_on/3", "put_on/8"
+  ]
+}
